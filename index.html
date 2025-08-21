@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css">
+  <title>Enock's Photography</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+</head>
+<body>
+<nav class="nav-bar">
+  <div class="logo">📷 Enock's Photography & Accessories</div>
+
+  <div class="menu">
+    <a href="#hero">Home</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#accessories">Accessories</a>
+    <a href="#about">About</a>
+     <a href="#contact">Contact</a>
+  </div>
+
+  <div class="social-icons">
+    <a href="https://facebook.com/profile.php?id=100090875633763"><i class="fab fa-facebook-f"></i></a>
+    <a href="https://instagram.com"><i class="fab fa-instagram"></i></a>
+    <a href="https://wa.me/233594705542"><i class="fab fa-whatsapp"></i></a>
+  <a href="https://x.com/SieEnockYaw5" target="_blank" aria-label="X" class="x-icon">
+  <svg width="20" height="24" viewBox="0 0 24 24" fill="#00ffff" xmlns="http://www.w3.org/2000/svg">
+    <path d="M20.292 3H16.71l-4.71 6.292L7.292 3H3l6.292 8.292L3 21h3.582l5.126-6.792L16.71 21H21l-6.292-8.292L20.292 3Z"/>
+  </svg>
+</a>
+
+</a>
+
+  </div>
+</nav>
+<header class="hero">
+  <div class="hero-images">
+    <img src="images/cover.jpg" alt="Hero 1" class="active" />
+    <img src="images/WhatsApp Image 2025-08-12 at 10.13.15.jpeg" alt="Hero 2" />
+    <img src="images/WhatsApp Image 2025-08-12 at 10.13.16.jpeg" alt="Hero 3" />
+  </div>
+  <div class="hero-content">
+    <h1>Capture Moments</h1>
+    <p>Photography & Accessories</p>
+  </div>
+</header>
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const images = document.querySelectorAll('.hero-images img');
+    let current = 0; 
+
+    setInterval(function () {
+      images[current].classList.remove('active');
+      current = (current + 1) % images.length;
+      images[current].classList.add('active');
+    }, 5000) ; 
+  })
+</script>
+
+
+
+  <section id="hero">
+    <h2>Welcome to Enock's Photography & Accessories</h2>
+    <p>Explore the world through our lens. From breathtaking landscapes to candid moments, we capture it all.</p>
+
+ 
+  <section id="gallery">
+    <h2>Gallery</h2>
+    <div class="gallery-grid">
+      <img src="images/snap(1).webp" alt="Sunset silhouette" />
+      <img src="images/snap(2).webp" alt="Foggy forest" />
+      <img src="images/snap(3).webp" alt="Portrait by window" />
+    </div>
+  </section>
+
+ 
+  <section id="accessories">
+    <h2>Accessories</h2>
+    <div class="accessory-cards">
+      <div class="card">
+        <img src="images/lens.jpg" alt="Camera Lens" />
+        <h3>Camera Lens</h3>
+        <p>$120</p>
+      </div>
+      <div class="card">
+        <img src="images/tripod.webp" alt="Tripod Stand" />
+        <h3>Tripod Stand</h3>
+        <p>$80</p>
+      </div>
+      <div class="card">
+        <img src="images/bag.webp" alt="Camera Bag" />
+        <h3>Camera Bag</h3>
+        <p>$45</p>
+      </div>
+
+      <div class="card">
+        <img src="images/remote-shutter-release-9@2x.jpg" alt="Camera Bag" />
+        <h3>Remote-Shutter</h3>
+        <p>$20</p>
+      </div>
+
+      <div class="card">
+        <img src="images/tt-rain-cover-1.webp" alt="Camera Bag" />
+        <h3>Rain Cover</h3>
+        <p>$30</p>
+      </div>
+    </div>
+     <section id="about">
+    <h2>About</h2>
+    <p>Enock's Photography is dedicated to capturing the beauty of the world through the lens. With a passion for photography and a keen eye for detail, we strive to create stunning images that tell a story.</p>
+    <p>Whether it's a breathtaking landscape, a candid moment, or a carefully staged shot, our goal is to bring out the essence of each subject. We also offer a range of high-quality photography accessories to enhance your shooting experience.</p>
+  </section>
+ <section id="contact">
+    <h2>Contact</h2>
+    <p>For inquiries, bookings, or collaborations, please reach out via email at <a href="mailto:enock@gmail.com">enock@gmail.com</a></p>
+    <p>Location: 35 Nii Sai Road, East Legon</p>
+    <p>Phone: <a href="tel:+233594705542">+233 594 705 542</a></p>
+  </section>
+
+
+  <footer>
+    <p>&copy; 2025 Enock's Photograph & Accessories. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
+
